@@ -11,7 +11,7 @@ permalink: /publicacoes
 A seguir, lista dos trabalhos beneficiados direta ou indiretamente pelo recurso computacional (a lista é composta por dados repassados pelos pesquisadores, e logo pode não ser completa).
 
 
-## Artigos em revistas ou *preprints* (somente os submetidos entre 2019 e 2022)
+## Artigos publicados em periódicos (somente os submetidos entre 2019 e 2022)
 
 1. ANDREANI, RAMOS, SECCHIN. Improving the global convergence of Inexact Restoration methods for constrained optimization problems. SIAM Journal on Optimization, 34(4):3429-3455, 2024
 
