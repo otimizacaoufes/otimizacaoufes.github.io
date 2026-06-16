@@ -10,8 +10,19 @@ permalink: /publicacoes
 
 A seguir, lista dos trabalhos beneficiados direta ou indiretamente pelo recurso computacional (a lista é composta por dados repassados pelos pesquisadores, e logo pode não ser completa).
 
+1. Thonimar V. Alencar, Jéferson A. S. Fortunato, Wiliam S. Hipólito-Ricaldi. Curvature--Radiation Geometries Across the Second CHIME/FRB Fast Radio Burst Population, 2026. https://arxiv.org/abs/2606.17039
 
-## Artigos publicados em periódicos (somente os submetidos entre 2019 e 2022)
+1. SECCHIN, L. D.; SILVA, P. J. S. . Parallel Newton methods for the continuous quadratic knapsack problem: A Jacobi and Gauss-Seidel tale 2026 (Artigo submetido)
+
+1. AMARAL, V. S. ; ANDREANI, R. ; SECCHIN, L. D. ; SILVA, GILSON N. . A flexible block coordinate descent method for unconstrained optimization under Hölder continuity 2026 (Artigo submetido)
+
+1. ANDREANI, R. ; ROSA, M. ; SECCHIN, L. D. . On the boundedness of multipliers in augmented Lagrangian methods for mathematical programs with complementarity constraints 2025 (Artigo submetido)
+
+1. SECCHIN, LEONARDO D; ROCHA, W. A. A. ; ROSA, M. ; LIBERTI, L. ; LAVOR, C. . A hybrid combinatorial-continuous strategy for solving molecular distance geometry problems 2025 (Artigo submetido)
+
+1. ROCHA, W. A. A. ; LAVOR, C. ; LIBERTI, L. ; COSTA, L. M. ; SECCHIN, L. D. ; MALLIAVIN, T. . An Angle-Based Algorithmic Framework for the Interval Discretizable Distance Geometry Problem 2025 (Artigo submetido)
+
+1. DA SILVA, P.C. ; FERREIRA, O.P. ; SECCHIN, L.D. ; SILVA, G.N. . Secant-inexact projection algorithms for solving a new class of constrained mixed generalized equations problems. JOURNAL OF COMPUTATIONAL AND APPLIED MATHEMATICS, v. 440, p. 115638, 2024
 
 1. ANDREANI, RAMOS, SECCHIN. Improving the global convergence of Inexact Restoration methods for constrained optimization problems. SIAM Journal on Optimization, 34(4):3429-3455, 2024
 
