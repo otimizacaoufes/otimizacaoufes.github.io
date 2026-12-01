@@ -18,12 +18,12 @@ Outros pesquisadores e seus estudantes de iniciação científica podem ter aces
 
 ### Acesso remoto
 
-- Acesso externo à UFES:
+- Acesso (interno ou externo à UFES):
 ~~~
 ssh USUARIO@externo.ceunes.ufes.br -p 25000
 ~~~
 
-- Acesso interno à UFES:
+- Acesso somente interno à UFES:
 ~~~
 ssh USUARIO@172.20.110.9 -p 25000
 ~~~
